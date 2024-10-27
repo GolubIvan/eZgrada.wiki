@@ -1,0 +1,7 @@
+|Rev.| Opis promjene/dodatka| Autori| Datum|
+|---|------|---|---|
+|0.1|Stvorena stranica Home| Ivan Golubić| 23.10.2024.|
+|0.2|Dopunjena stranica Home| Sara Lazarušić| 27.10.2024.|
+|0.3|Stvorena stranica za Opis projektnog zadatka| Sara Lazarušić| 27.10.2024.|
+|0.4|Stvorena stranica za Analizu zahtjeva, dodani početni funkcionalni i nefunkcionalni zahtjevi te dionici i aktori sa svojim funkcionalnim zahtjevima| Sara Lazarušić| 27.10.2024.|
+|0.5|Stvorena stranica za Dnevnik promjena dokumentacije| Sara Lazarušić | 27.10.2024.|
