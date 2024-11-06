@@ -8,4 +8,8 @@
 |0.6|Stvorena stranica za Dnevnik promjena dokumentacije| Sara Lazarušić | 27.10.2024.|
 |0.7|Stvorena stranica za Specifikacija zahtjeva sustava i dodani obrasci| Lovro Nidogon | 30.10.2024.|
 |0.8|Dodani stupci Izvor i Kriterij prihvaćanja u Analizi zahtjeva, popravljeni dionici| Sara Lazarušić| 03.11.2024.|
-|0.9|Stvorena i nadopunjena stranica Arhitektura i dizajn sustava| Vedran Vrabec | 6.11.2024. |
+|0.9|Uređena stranica za Specifikaciju zahtjeva sustava| Lovro Nidogon | 3.11.2024. |
+|0.10|Dodana arhitektura baze podataka| Marin Rossini | 4.11.2024. |
+|0.11|Stvorena i nadopunjena stranica Arhitektura i dizajn sustava| Vedran Vrabec | 6.11.2024. |
+
+
