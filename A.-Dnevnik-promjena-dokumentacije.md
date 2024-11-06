@@ -2,9 +2,10 @@
 |---|------|---|---|
 |0.1|Stvorena stranica Home| Ivan Golubić| 23.10.2024.|
 |0.2|Dopunjena stranica Home| Sara Lazarušić| 27.10.2024.|
-|0.3|Stvorena stranica za Opis projektnog zadatka| Sara Lazarušić| 27.10.2024.|
-|0.4|Stvorena stranica za Analizu zahtjeva, dodani početni funkcionalni i nefunkcionalni zahtjevi te dionici i aktori sa svojim funkcionalnim zahtjevima| Sara Lazarušić| 27.10.2024.|
-|0.5|Stvorena stranica za Dnevnik promjena dokumentacije| Sara Lazarušić | 27.10.2024.|
-|0.6|Stvorena stranica za Specifikacija zahtjeva sustava i dodani obrasci| Lovro Nidogon | 30.10.2024.|
-|0.7|Dodani stupci Izvor i Kriterij prihvaćanja u Analizi zahtjeva, popravljeni dionici| Sara Lazarušić| 03.11.2024.|
-|0.8|Stvorena i nadopunjena stranica Arhitektura i dizajn sustava| Vedran Vrabec | 6.11.2024. |
+|0.3|Dopunjena stranica Home i dodan cilj projekta| Kristian Lovey| 27.10.2024.|
+|0.4|Stvorena stranica za Opis projektnog zadatka| Sara Lazarušić| 27.10.2024.|
+|0.5|Stvorena stranica za Analizu zahtjeva, dodani početni funkcionalni i nefunkcionalni zahtjevi te dionici i aktori sa svojim funkcionalnim zahtjevima| Sara Lazarušić| 27.10.2024.|
+|0.6|Stvorena stranica za Dnevnik promjena dokumentacije| Sara Lazarušić | 27.10.2024.|
+|0.7|Stvorena stranica za Specifikacija zahtjeva sustava i dodani obrasci| Lovro Nidogon | 30.10.2024.|
+|0.8|Dodani stupci Izvor i Kriterij prihvaćanja u Analizi zahtjeva, popravljeni dionici| Sara Lazarušić| 03.11.2024.|
+|0.9|Stvorena i nadopunjena stranica Arhitektura i dizajn sustava| Vedran Vrabec | 6.11.2024. |
