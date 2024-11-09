@@ -11,6 +11,6 @@
 |0.9|Uređena stranica za Specifikaciju zahtjeva sustava| Lovro Nidogon | 3.11.2024. |
 |0.10|Dodana arhitektura baze podataka| Marin Rossini | 4.11.2024. |
 |0.11|Stvorena i nadopunjena stranica Arhitektura i dizajn sustava| Vedran Vrabec | 6.11.2024. |
-|0.12|Nadopunjen i uređen Opis projekta| Kristian Lovey| 6.11.2024. |
+|0.12|Nadopunjen i uređen Opis projekta| Kristian Lovey| 9.11.2024. |
 
 
