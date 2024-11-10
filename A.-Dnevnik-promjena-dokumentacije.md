@@ -13,5 +13,6 @@
 |0.11|Stvorena i nadopunjena stranica Arhitektura i dizajn sustava| Vedran Vrabec | 6.11.2024. |
 |0.12|Dodane slike UML dijagrama| Marin Rossini | 6.11.2024. |
 |0.13|Nadopunjen i uređen Opis projekta| Kristian Lovey| 9.11.2024. |
+|0.14|Dodan opis baze podataka| Marin Rossini | 10.11.2024. |
 
 
