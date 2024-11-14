@@ -15,5 +15,6 @@
 |0.13|Nadopunjen i uređen Opis projekta| Kristian Lovey| 9.11.2024. |
 |0.14|Dodan opis baze podataka| Marin Rossini | 10.11.2024. |
 |0.15|Dodana literatura i sastanci tima| Kristian Lovey| 10.11.2024. |
+|0.16|Dodane slike i opis arhitekture sustava| Vedran Vrabec, Dino Dervišević| 14.11.2024. |
 
 
