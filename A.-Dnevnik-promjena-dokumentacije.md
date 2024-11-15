@@ -17,3 +17,4 @@
 |0.15|Dodana literatura i sastanci tima| Kristian Lovey| 10.11.2024. |
 |0.16|Dodane slike i opis arhitekture sustava| Vedran Vrabec, Dino Dervišević| 14.11.2024. |
 |0.17|Dodan opis sekvencijskog dijagrama i uređeni obrasci| Lovro Nidogon | 15.11.2024. |
+|0.18|Dodana tablica aktivnosti| Ivan Golubić | 15.11.2024. |
