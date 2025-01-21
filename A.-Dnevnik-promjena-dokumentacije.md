@@ -19,3 +19,4 @@
 |0.17|Dodan opis sekvencijskog dijagrama i uređeni obrasci| Lovro Nidogon | 15.11.2024. |
 |0.18|Dodana tablica aktivnosti| Ivan Golubić | 15.11.2024. |
 |0.19|Dodan opis sekvencijskog dijagrama i ažurirane slike UML dijagrama|Marin Rossini|15.11.2024.|
+|0.20|Dodane tehnologije i alati korišteni u izradi aplikacije|Marin Rossini|21.1.2025.|
