@@ -107,3 +107,52 @@
 * Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
 * Teme sasanka:
 > * Puštanje aplikacije u pogon
+
+10. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
+
+11. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
+
+12. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
+
+13. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
+
+14. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
+
+15. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
+
+16. Sastanak
+
+* Datum: 11.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Puštanje aplikacije u pogon
