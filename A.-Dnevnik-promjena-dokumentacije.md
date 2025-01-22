@@ -20,3 +20,7 @@
 |0.18|Dodana tablica aktivnosti| Ivan Golubić | 15.11.2024. |
 |0.19|Dodan opis sekvencijskog dijagrama i ažurirane slike UML dijagrama|Marin Rossini|15.11.2024.|
 |0.20|Dodane tehnologije i alati korišteni u implementaciji aplikacije|Marin Rossini|21.1.2025.|
+|0.21|Dodani dijagrami aktivnosti i razmještaja|Kristian Lovey|21.1.2025.|
+|0.22|Dodani dijagrami stanja i komponenti|Kristian Lovey i Marin Rossini|21.1.2025.|
+|0.23|Dodane upute za puštanje u pogon|Marin Rossini|21.1.2025.|
+|0.24|Ažuriranje stranica i wiki-ja|Kristian Lovey |21.1.2025.|
