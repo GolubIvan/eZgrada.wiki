@@ -2,7 +2,7 @@
 
 | _Aktivnosti_                          | _Sara Lazarušić_ | _Lovro Nidogon_ | _Marin Rossini_| _Kristian Lovey_ | _Vedran Vrabec_ | _Dino Dervišević_ | _Ivan Golubić_ |
 |--------------------------------------|:--------------:|:-------------:|:-------------:|:---------------:|:-------------:|:----------:|:------------:|
-| Dokumentacija    |      10        |      6      |      7      |        10        |       5        |     5       |       5    |
+| Postavljanje i uređivanje gitHuba    |      2        |      1      |      1      |        3        |               |            |       1    |
 | Ažuriranje README-a                  |      2        |               |        0.5    |        1.5      |               |            |              |
 | Uređivanje wiki-ja                   |      3        |      1.4      |      2        |        2        |               |            |     0.5      |
 | Opis projektnog zadatka              |               |               |               |         6       |               |            |              |
