@@ -25,3 +25,4 @@
 |0.23|Dodane upute za puštanje u pogon|Marin Rossini|21.1.2025.|
 |0.24|Ažuriranje stranica i wiki-ja|Kristian Lovey |21.1.2025.|
 |0.25|Promijenjen dijagram razreda|Dino Dervišević|23.1.2025.|
+|0.26|Ažuriran prikaz arhitekture kontrolera|Vedran Vrabec|23.1.2025.|
