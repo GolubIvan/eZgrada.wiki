@@ -22,7 +22,7 @@
 | Dijagram komponenti                  |        2       |               |        2      |        3.5      |               |            |              |
 | Ispitivanje programskog rješenja     |               |               |       10       |        7        |               |            |       4       |
 | Popis literature                     |               |               |       1       |        1.5      |               |            |              |
-| Prikaz aktivnosti                    |               |               |               |                 |       1       |            |      0.5     |
+| Prikaz aktivnosti                    |               |               |               |         1        |              |            |      0.5     |
 | Zaključak i budući rad               |               |               |               |                 |               |            |       1.5    |
 |                                      |               |               |               |                 |               |            |              |
 | Upravljanje projektom                |      2.5      |      2        |               |                 |               |            |       3.5    |
@@ -32,7 +32,7 @@
 | Učenje o korištenim tehnologijama    |      6        |       6       |       8       |        8        |      10       |    10.5    |     11        |
 | Izrada baze                          |               |               |       5.5     |                 |      1        |    0.5     |      0.5     |
 | Izrada dizajna u Figmi               |               |               |               |        5.5      |               |            |              |
-| Sastanci                             |      17       |      17       |       14       |       14         |      16       |    16      |     15       |
+| Sastanci                             |      17       |      17       |       14       |       14         |      17       |    17      |     15       |
 
 
 
