@@ -20,7 +20,7 @@
 | Dijagram stanja                      |               |               |         4      |         4        |              |           |             |
 | Dijagram aktivnosti                  |               |               |        5      |        5.5      |               |            |              |
 | Dijagram komponenti                  |               |               |        5      |        5.5      |               |            |              |
-| Ispitivanje programskog rješenja     |               |               |       8       |        8        |               |            |       4       |
+| Ispitivanje programskog rješenja     |               |               |       10       |        8        |               |            |       4       |
 | Popis literature                     |               |               |       1       |        1.5      |               |            |              |
 | Prikaz aktivnosti                    |               |               |               |                 |       1       |            |      0.5     |
 | Zaključak i budući rad               |               |               |               |                 |               |            |       1.5    |
