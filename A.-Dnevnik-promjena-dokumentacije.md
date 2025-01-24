@@ -27,3 +27,5 @@
 |0.25|Promijenjen dijagram razreda|Dino Dervišević|23.1.2025.|
 |0.26|Ažuriran prikaz arhitekture kontrolera|Vedran Vrabec|23.1.2025.|
 |0.27|Ažuriran dijagram razreda|Kristian Lovey |23.1.2025.|
+|0.28|Ažurirano testiranje komponenti|Ivan Golubić |23.1.2025.|
+|0.29|Ažuriran dijagram aktivnosti|Ivan Golubić |24.1.2025.|
