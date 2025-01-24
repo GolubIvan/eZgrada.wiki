@@ -19,7 +19,7 @@
 | Dijagram razreda                      |               |               |               |                 |       5       |     5      |             |
 | Dijagram stanja                      |               |               |         4      |         4        |              |           |             |
 | Dijagram aktivnosti                  |               |               |               |        5.5      |               |            |              |
-| Dijagram komponenti                  |               |               |        3      |        4.5      |               |            |              |
+| Dijagram komponenti                  |        2       |               |        2      |        3.5      |               |            |              |
 | Ispitivanje programskog rješenja     |               |               |       10       |        7        |               |            |       4       |
 | Popis literature                     |               |               |       1       |        1.5      |               |            |              |
 | Prikaz aktivnosti                    |               |               |               |                 |       1       |            |      0.5     |
