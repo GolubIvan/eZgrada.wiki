@@ -4,7 +4,7 @@
 |--------------------------------------|:--------------:|:-------------:|:-------------:|:---------------:|:-------------:|:----------:|:------------:|
 | Postavljanje i uređivanje gitHuba    |      4         |      1        |      3        |        4        |               |            |       2    |
 | Ažuriranje README-a                  |      2.5        |               |        1     |        2.5      |               |            |              |
-| Uređivanje wiki-ja                   |      3        |      1.4      |      3        |        4        |               |            |     1        |
+| Uređivanje wiki-ja                   |      3        |      1.4      |      9        |        10        |               |            |     1        |
 | Opis projektnog zadatka              |               |               |               |         6       |               |            |              |
 | Definiranje zahtjeva                 |      4        |               |               |                 |               |            |              |
 | Analiza zahtjeva                     |     0.5       |      0.5      |       1       |       0.5       |      0.5      |    0.5     |     0.5      |
@@ -16,20 +16,20 @@
 | Definiranje baze podataka            |               |               |       6       |                 |      0.5      |    0.5     |              |
 | Opis baze podataka                   |               |               |       3.5     |                 |               |            |              |
 | Dijagram baze podataka               |               |               |       2       |                 |       0.2     |     0.2    |              |
-| Dijagram razreda                      |               |               |               |                 |       4       |     4      |             |
+| Dijagram razreda                      |               |               |               |                 |       5       |     5      |             |
 | Dijagram stanja                      |               |               |         4      |         4        |              |           |             |
-| Dijagram aktivnosti                  |               |               |        5      |        5.5      |               |            |              |
+| Dijagram aktivnosti                  |               |               |               |        5.5      |               |            |              |
 | Dijagram komponenti                  |               |               |        5      |        5.5      |               |            |              |
-| Ispitivanje programskog rješenja     |               |               |       10       |        8        |               |            |       4       |
+| Ispitivanje programskog rješenja     |               |               |       12       |        8        |               |            |       4       |
 | Popis literature                     |               |               |       1       |        1.5      |               |            |              |
 | Prikaz aktivnosti                    |               |               |               |                 |       1       |            |      0.5     |
 | Zaključak i budući rad               |               |               |               |                 |               |            |       1.5    |
 |                                      |               |               |               |                 |               |            |              |
 | Upravljanje projektom                |      2.5      |      2        |               |                 |               |            |       3.5    |
-| Backend                              |               |               |               |                 |     31       |    32      |     33       |
-| Frontend                             |      46       |       46      |               |                 |               |            |              |
+| Backend                              |               |               |               |                 |     35        |    36      |     37       |
+| Frontend                             |      60       |       60      |               |                 |               |            |              |
 | Deployment                           |               |               |               |        7        |               |            |      9       |
-| Učenje o korištenim tehnologijama    |      6        |       6       |       4.5     |        6.5        |      10       |    10.5    |     11        |
+| Učenje o korištenim tehnologijama    |      6        |       6       |       8       |        8        |      10       |    10.5    |     11        |
 | Izrada baze                          |               |               |       5.5     |                 |      1        |    0.5     |      0.5     |
 | Izrada dizajna u Figmi               |               |               |               |        5.5      |               |            |              |
 | Sastanci                             |      17       |      17       |       14       |       14         |      16       |    16      |     15       |
