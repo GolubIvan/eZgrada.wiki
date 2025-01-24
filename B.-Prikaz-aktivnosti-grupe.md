@@ -17,18 +17,18 @@
 | Opis baze podataka                   |               |               |       3.5     |                 |               |            |              |
 | Dijagram baze podataka               |               |               |       2       |                 |       0.2     |     0.2    |              |
 | Dijagram stanja                      |               |               |               |                 |       4       |     4      |      1       |
-| Dijagram aktivnosti                  |               |               |               |                 |               |            |              |
-| Dijagram komponenti                  |               |               |               |                 |               |            |              |
-| Ispitivanje programskog rješenja     |               |               |               |                 |               |            |              |
-| Popis literature                     |               |               |               |                 |               |            |              |
+| Dijagram aktivnosti                  |               |               |        1      |        1.5      |               |            |              |
+| Dijagram komponenti                  |               |               |        1      |        1.5      |               |            |              |
+| Ispitivanje programskog rješenja     |               |               |       3       |        3        |               |            |       3       |
+| Popis literature                     |               |               |       1       |        1.5      |               |            |              |
 | Prikaz aktivnosti                    |               |               |               |                 |       1       |            |      0.5     |
-| Zaključak i budući rad               |               |               |               |                 |               |            |              |
+| Zaključak i budući rad               |               |               |               |                 |               |            |        1     |
 |                                      |               |               |               |                 |               |            |              |
 | Upravljanje projektom                |      1.5      |      1        |               |                 |               |            |       3.0    |
-| Backend                              |               |               |               |                 |      23       |    25      |     20       |
-| Frontend                             |      35       |       35      |               |                 |               |            |              |
-| Deployment                           |               |               |               |        7        |               |            |      8       |
-| Učenje o korištenim tehnologijama    |      6        |       6       |       4.5     |        6.5        |      10       |    10.5    |     8        |
+| Backend                              |               |               |               |                 |      23       |    25      |     23       |
+| Frontend                             |      37       |       37      |               |                 |               |            |              |
+| Deployment                           |               |               |               |        7        |               |            |      9       |
+| Učenje o korištenim tehnologijama    |      6        |       6       |       4.5     |        6.5        |      10       |    10.5    |     9        |
 | Izrada baze                          |               |               |       5.5     |                 |      1        |    0.5     |      0.5     |
 | Izrada dizajna u Figmi               |               |               |               |        5.5      |               |            |              |
 | Sastanci                             |      15       |      15       |       10       |       11         |      16       |    16      |     15       |
