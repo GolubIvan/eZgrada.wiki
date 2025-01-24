@@ -30,3 +30,4 @@
 |0.28|Ažurirano testiranje komponenti|Ivan Golubić |23.1.2025.|
 |0.29|Ažuriran dijagram aktivnosti|Ivan Golubić |24.1.2025.|
 |0.30|Dodan novi dijagram komponenti i opis|Sara Lazarušić |24.1.2025.|
+|0.31|Ažuriran opis arhitekture kontrolera|Vedran Vrabec|24.1.2025.|
