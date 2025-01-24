@@ -124,24 +124,28 @@
 
 12. Sastanak
 
-* Datum: 11.11.2024.
+* Datum: 9.12.2024.
 * Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
 * Teme sasanka:
-> * Puštanje aplikacije u pogon
+> * Nastavak rada nakon prve revizije
+> * Podjela rada svi članovima projekta
 
 13. Sastanak
 
-* Datum: 11.11.2024.
+* Datum: 11.12.2024.
 * Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
 * Teme sasanka:
-> * Puštanje aplikacije u pogon
+> * Revizija projekta s asistentima
+> * Dogovori za dalje, svatko kreće raditi na svom dijelu projekta
 
 14. Sastanak
 
-* Datum: 11.11.2024.
+* Datum: 10.1.2024.
 * Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
 * Teme sasanka:
-> * Puštanje aplikacije u pogon
+> * Dovršavanje glavnih značajki projekta
+> * Osvrt na moguće nedostatke i plan za finalizaciju aplikacije
+> * Usklađivanje sa grupom u paru 
 
 15. Sastanak
 
@@ -152,7 +156,16 @@
 
 16. Sastanak
 
-* Datum: 11.11.2024.
+* Datum: 15.11.2024.
 * Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
 * Teme sasanka:
-> * Puštanje aplikacije u pogon
+> * Osvrt na dokumentaciju i dijagrame
+
+
+17. Sastanak
+
+* Datum: 15.11.2024.
+* Prisustvovali: I. Golubić, S. Lazarušić, L. Nidogon, M. Rossini, V. Vrabec, D. Dervišević, K. Lovey
+* Teme sasanka:
+> * Diskusija s asistentima oko mogućih nedostaka
+> * Finalizacija projekta
